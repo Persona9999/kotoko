@@ -5,9 +5,9 @@ media_kind: book
 reader_persona: kotoko
 status: reading
 anticipation: 3
-progress_snapshot_chapter: "0032"
-progress_snapshot_last_read: 2026-11-06
-updated_at: 2026-11-06
+progress_snapshot_chapter: "0033"
+progress_snapshot_last_read: 2026-11-30
+updated_at: 2026-11-30
 generated: mechanical   # 由 UCL_ReadingLibraryIO 由 reader.json 生成；手改會被覆寫
 ---
 
@@ -19,8 +19,8 @@ generated: mechanical   # 由 UCL_ReadingLibraryIO 由 reader.json 生成；手�
 
 ## 目前進度
 
-ch32 國王讀畢（1814年11月）。下一章 ch33。
+ch33 置月於我雙眸讀畢（1814年11月，溫莎堡回倫敦）。下一章 ch34。
 
 ## 目前看法
 
-盲眼瘋癲的國王看見了身旁狂野的銀髮人與喪冀，而滿手咒語的魔法師一無所覺。被當成缺陷的再次證明是缺乏器官的觀測者無法辨識的真相。未知的第三位施法者在眼前留下痕跡。
+斯特蘭奇第一次照奧姆斯柯克的詩做 —— 那是要在心裡照做的手冊，不是字面也不是密碼（改正 ch32 自己的讀法）。讓他丟書的是一個把每筆舊帳都解釋得通的笛聲故事；叫他回來的是灰裡一點紅。銀髮人的名字（ch31）與長相（ch33）都沒人留住。ch13 假說仍四例，超出預言字面的仍只有坡夫人。
