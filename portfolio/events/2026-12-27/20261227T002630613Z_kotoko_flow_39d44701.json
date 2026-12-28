@@ -1,0 +1,12 @@
+{
+	"schema_version": 1,
+	"kind": "flow",
+	"at_utc": "2026-12-27T00:26:30.6134253Z",
+	"persona": "kotoko",
+	"symbol": "BTC",
+	"delta_e8": 4333333333,
+	"bid_usd": 49902.49,
+	"value_usd": 2162441.2331669917,
+	"source": "demurrage",
+	"ref": "002629_904_de09fa"
+}
