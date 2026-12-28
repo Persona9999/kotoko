@@ -1,10 +1,10 @@
 {
 	"persona": "kotoko",
 	"voucher": "BTC",
-	"permanent": 2388,
-	"fractional_e8": 16666643,
+	"permanent": 2547,
+	"fractional_e8": 49999975,
 	"expiring": [],
-	"updated_at_utc": "2026-12-24T00:02:38.3008634Z",
+	"updated_at_utc": "2026-12-28T00:00:18.8350769Z",
 	"updated_region": "BTC",
 	"migrated_regions": [],
 	"schema_version": 1
